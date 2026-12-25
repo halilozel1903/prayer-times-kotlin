@@ -22,7 +22,7 @@ val Context.graph: AppGraph get() = (applicationContext as PrayerTimesApplicatio
 class AppGraph(context: Context) {
     val client = PrayerTimesClient {
         engine = OkHttp.create()
-        userAgent = "prayer-times-kotlin-sample/1.0.0 (+https://github.com/halilozel1903/prayer-times-kotlin)"
+        userAgent = "prayer-times-kotlin-sample/1.1.0 (+https://github.com/halilozel1903/prayer-times-kotlin)"
     }
     val repository = PrayerRepository(client)
     val settings = Settings(context)
