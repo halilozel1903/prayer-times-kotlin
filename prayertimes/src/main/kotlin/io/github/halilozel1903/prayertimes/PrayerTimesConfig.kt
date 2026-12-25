@@ -34,7 +34,7 @@ public class PrayerTimesConfig internal constructor() {
     public var cacheSize: Int = 64
 
     /** Sent with every request. */
-    public var userAgent: String = "prayer-times-kotlin/1.0.0 (+https://github.com/halilozel1903/prayer-times-kotlin)"
+    public var userAgent: String = "prayer-times-kotlin/1.1.0 (+https://github.com/halilozel1903/prayer-times-kotlin)"
 
     /** Timeout of one request, in milliseconds. */
     public var requestTimeoutMillis: Long = 20_000
